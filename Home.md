@@ -15,3 +15,4 @@ Welcome to the conservatoryShader wiki!
 * Stop 2
 * Stop 3
 * Stop 4
+* Stop Server
